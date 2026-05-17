@@ -1,5 +1,5 @@
 const terminalLines = [
-  { prompt: '~', text: 'whoami', output: 'xanshi — professional skid, terrible cs2 movement player, general dumbass' },
+  { prompt: '~', text: 'whoami', output: 'xanshi — professional skid, terrible cs2 movement player, general dimwit' },
   { prompt: '~', text: 'WAKE.UP', output: 'you are sleeping. the rich take and the non suffer. its time something was done.' },
   { prompt: '~', text: 'status', output: 'online — doing something stupid and asking ai' },
 ] as const
