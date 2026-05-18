@@ -31,18 +31,18 @@ function createStreamLine(text: string, fullyRevealed: boolean): StreamLine {
 
 function logLineTone(text: string): string {
   if (text.startsWith('[ OK ]')) {
-    return 'text-emerald-400 [text-shadow:0_0_14px_rgba(52,211,153,0.45)]'
+    return 'text-stone-500'
   }
   if (text.includes(': RX ') || text.includes('proto=')) {
-    return 'text-cyan-400 [text-shadow:0_0_14px_rgba(34,211,238,0.4)]'
+    return 'text-slate-500'
   }
   if (text.startsWith('xanshi@')) {
-    return 'text-violet-300 [text-shadow:0_0_14px_rgba(196,181,253,0.35)]'
+    return 'text-neutral-400'
   }
   if (text.startsWith('[')) {
-    return 'text-amber-200/90 [text-shadow:0_0_12px_rgba(251,191,36,0.25)]'
+    return 'text-neutral-500'
   }
-  return 'text-zinc-300 [text-shadow:0_0_10px_rgba(212,212,216,0.2)]'
+  return 'text-neutral-600'
 }
 
 type LogLineProps = {
@@ -211,7 +211,7 @@ export function LivingLogStream() {
       </div>
 
       <div
-        className="absolute inset-y-0 left-0 hidden w-80 opacity-50 lg:block"
+        className="absolute inset-y-0 left-0 hidden w-80 opacity-35 lg:block"
         style={{ maskImage: FADE_MASK, WebkitMaskImage: FADE_MASK }}
       >
         <div className="h-full scale-x-[-1]">
@@ -220,10 +220,10 @@ export function LivingLogStream() {
       </div>
 
       <div
-        className="absolute inset-0 opacity-30"
+        className="absolute inset-0 opacity-20"
         style={{
           backgroundImage:
-            'linear-gradient(105deg, transparent 35%, rgba(34,211,238,0.06) 50%, transparent 65%)',
+            'linear-gradient(105deg, transparent 35%, rgba(163,163,163,0.04) 50%, transparent 65%)',
         }}
       />
     </div>
